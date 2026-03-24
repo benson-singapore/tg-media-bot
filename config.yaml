@@ -1,0 +1,48 @@
+# Telegram Media Bot 配置文件
+
+bot:
+  # Telegram Bot Token (从 @BotFather 获取)
+  bot_key: "Bot_Key"
+  # 是否开启 debug 模式
+  debug: false
+
+# 监控设置
+monitor:
+  # 是否启用监控 (true/false)
+  enabled: true
+  # 监控的聊天类型: all / private / group / supergroup / channel
+  # 可以配置多个，用逗号分隔
+  allowed_chat_types:
+    - "private"
+    - "group"
+    - "supergroup"
+    - "channel"
+  # 白名单用户 ID（只监控这些用户，为空则监控所有用户）
+  allowed_user_ids: []
+  # 白名单聊天 ID（只监控这些聊天，为空则监控所有聊天）
+  allowed_chat_ids: []
+
+# 回复设置
+reply:
+  # 是否自动回复 file_id 信息
+  auto_reply: true
+  # 回复消息的格式模板
+  # 可用变量: {file_id}, {file_type}, {file_name}, {file_size}, {chat_id}, {user_id}, {username}
+  template: |
+    📎 资源信息:
+    ├ 类型: {file_type}
+    ├ 文件名: {file_name}
+    ├ 大小: {file_size}
+    ├ Chat ID: {chat_id}
+    ├ User ID: {user_id}
+    └ File ID:
+    {file_id}
+
+# 日志设置
+log:
+  # 日志级别: debug / info / warn / error
+  level: "info"
+  # 是否输出到文件
+  to_file: false
+  # 日志文件路径
+  file_path: "logs/bot.log"
