@@ -19,6 +19,22 @@
 | `/audio <file_id>` | 回显音频 |
 | `/document <file_id>` | 回显文件 |
 
+
+## 预览
+
+**发送媒体文件，自动回复资源信息：**
+
+![自动回复资源信息](images/iShot_2026-03-24_17.45.07.png)
+
+**`/start` 使用说明：**
+
+![start 命令](images/iShot_2026-03-24_17.43.49.png)
+
+**`/image <file_id>` 回显图片：**
+
+![image 命令回显](images/iShot_2026-03-24_17.44.32.png)
+
+
 ## 配置
 
 复制并编辑 `config.yaml`：
