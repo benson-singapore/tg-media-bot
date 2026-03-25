@@ -2,7 +2,7 @@
 
 bot:
   # Telegram Bot Token (从 @BotFather 获取)
-  bot_key: "Bot_Key"
+  bot_key: "Telegram Bot Token"
   # 是否开启 debug 模式
   debug: false
 
@@ -27,7 +27,7 @@ reply:
   # 是否自动回复 file_id 信息
   auto_reply: true
   # 回复消息的格式模板
-  # 可用变量: {file_id}, {file_type}, {file_name}, {file_size}, {chat_id}, {user_id}, {username}
+  # 可用变量: {file_id}, {file_type}, {file_name}, {file_size}, {chat_id}, {user_id}, {username}, {message_id}
   template: |
     📎 资源信息:
     ├ 类型: {file_type}
@@ -35,6 +35,7 @@ reply:
     ├ 大小: {file_size}
     ├ Chat ID: {chat_id}
     ├ User ID: {user_id}
+    ├ Message ID: {message_id}
     └ File ID:
     {file_id}
 

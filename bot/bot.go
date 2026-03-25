@@ -283,6 +283,7 @@ func (b *Bot) formatReply(msg *tgbotapi.Message, info *MediaInfo) string {
 		"{chat_id}", fmt.Sprintf("%d", msg.Chat.ID),
 		"{user_id}", userID,
 		"{username}", username,
+		"{message_id}", fmt.Sprintf("%d", msg.MessageID),
 	)
 
 	return r.Replace(tmpl)
